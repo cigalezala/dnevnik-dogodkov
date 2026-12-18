@@ -9,6 +9,7 @@ const KLJUC = 'dogodki-vajaA';   // ime zapisa v localStorage
 const obrazec = document.querySelector('#obrazec');
 const poljeNaziv = document.querySelector('#naziv');
 const poljeDatum = document.querySelector('#datum');
+const poljeLokacija = document.querySelector('#lokacija');
 const seznam = document.querySelector('#seznam');
 const stevec = document.querySelector('#stevec');
 const prazno = document.querySelector('#prazno');
@@ -27,8 +28,8 @@ function shrani() {
   localStorage.setItem(KLJUC, JSON.stringify(dogodki));
 }
 
-function dodajDogodek(naziv, datum) {
-  const dogodek = { id: Date.now(), naziv, datum };
+function dodajDogodek(naziv, datum, lokacija) {
+  const dogodek = { id: Date.now(), naziv, datum, lokacija };
   dogodki.push(dogodek);
   shrani();
   return dogodek;
