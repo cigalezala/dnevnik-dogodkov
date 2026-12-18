@@ -42,7 +42,7 @@ Tukaj v README (ikona svinčnika) izpolnite tabelo:
 | --- | --- | --- | --- |
 | 1 | javascript je iskal css razred, html pa ima definiran id | .seznam v #seznam | dodala sem dogodek in seznam se je povečal v številko ena|
 | 2 | local sotrage sharnjuje samo besedilo|  da sem dodala json.stringfy(), pretvori besedilo v json| dodam a, osvezim, zbrisem in znova osvezim, po osvezitvi je a v seznamu in v prebranem json, po izbrisu je v shrambi [] in stevec kaze 0|
-| 3 | | | |
+| 3 | shranjeval je po nazivu ne po datumu | v 51 vrstici sem spremenila da ni po nazivu ampak po datumu | shranila sem dogodek  |
 
 Če ste uporabljali AI, dodajte kratek **dnevnik rabe AI**: datum, orodje, povzetek poziva, kaj ste prevzeli in kako ste preverili.
 
