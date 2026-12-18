@@ -40,8 +40,8 @@ Tukaj v README (ikona svinčnika) izpolnite tabelo:
 
 | Napaka | Vzrok | Popravek | Kako sem preveril |
 | --- | --- | --- | --- |
-| 1 | | | |
-| 2 | | | |
+| 1 | javascript je iskal css razred, html pa ima definiran id | .seznam v #seznam | dodala sem dogodek in seznam se je povečal v številko ena|
+| 2 | local sotrage sharnjuje samo besedilo|  da sem dodala json.stringfy(), pretvori besedilo v json| dodam a, osvezim, zbrisem in znova osvezim, po osvezitvi je a v seznamu in v prebranem json, po izbrisu je v shrambi [] in stevec kaze 0|
 | 3 | | | |
 
 Če ste uporabljali AI, dodajte kratek **dnevnik rabe AI**: datum, orodje, povzetek poziva, kaj ste prevzeli in kako ste preverili.
