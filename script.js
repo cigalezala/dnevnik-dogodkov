@@ -55,7 +55,7 @@ function prikazi() {
     const vrstica = document.createElement('li');
 
     const besedilo = document.createElement('span');
-    besedilo.textContent = `${lepDatum(d.datum)} – ${d.naziv}`;   // textContent: vnos ostane besedilo
+    besedilo.textContent = `${lepDatum(d.datum)} – ${d.naziv} – ${d.lokacija || ''}`;   // textContent: vnos ostane besedilo
 
     const gumb = document.createElement('button');
     gumb.type = 'button';
@@ -77,7 +77,7 @@ function prikazi() {
 // Dogodek → funkcija → sprememba DOM
 obrazec.addEventListener('submit', (e) => {
   e.preventDefault();                       // brez tega bi brskalnik poslal obrazec in osvežil stran
-  dodajDogodek(poljeNaziv.value.trim(), poljeDatum.value);
+  dodajDogodek(poljeNaziv.value.trim(), poljeDatum.value, poljeLokacija.value.trim());
   obrazec.reset();
   poljeNaziv.focus();
   prikazi();
