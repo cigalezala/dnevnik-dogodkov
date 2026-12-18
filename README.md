@@ -46,6 +46,27 @@ Tukaj v README (ikona svinčnika) izpolnite tabelo:
 
 Če ste uporabljali AI, dodajte kratek **dnevnik rabe AI**: datum, orodje, povzetek poziva, kaj ste prevzeli in kako ste preverili.
 
+Dnevnik rabe AI
+
+- Datum: 18. 12. 2026
+- Orodje: ChatGPT
+- Povzetek poziva: V JavaScriptu se mi pri prikazu seznama pojavi napaka replaceChildren. Zakaj se dogodki ne prikazujejo na seznamu in kako lahko popravim kodo?
+- Kaj sem prevzela: Popravek iz .seznam v #seznam.
+- Kako sem preverila: Primerjala sem identifikator v HTML s selektorjem v JavaScriptu.
+
+- Datum: 18. 12. 2026
+- Orodje: ChatGPT
+- Poziv:  Poleg tega se dogodki razvrščajo po nazivu namesto po datumu. Kje je napaka in kako jo odpravim?
+- Kaj sem prevzela: Spremembo razvrščanja dogodkov po datumu namesto po nazivu iz a.naziv in b.naziv v a.datum in b.datum..
+- Kako sem preverila: Dodala sem dogodek in preverila, ali se je prikazal na seznamu ter ali se je števec povečal na 1. Za preverjanje pravilnega razvrščanja je treba dodati še dogodke z različnimi datumi in preveriti njihov vrstni red.
+
+- Datum: 18. 12. 2026
+- Orodje: ChatGPT
+- Poziv: Zakaj se mi dogodki po osvežitvi strani ne prikažejo več in kako jih pravilno shranim v localStorage?
+- Kaj sem prevzela: Dodala sem JSON.stringify(), ki pretvori seznam dogodkov v besedilo za pravilno shranjevanje v localStorage.
+- Kako sem preverila: Dodala sem dogodek, osvežila stran in preverila, ali je ostal na seznamu. Nato sem ga izbrisala in po ponovni osvežitvi preverila, ali je seznam prazen.
+
+
 ## 5. Oddaja
 
 V Moodle (naloga »Vaja A«) do **23:59 na dan vaje** oddate povezavo do svojega repozitorija (`https://github.com/<vaše-uporabniško-ime>/dnevnik-dogodkov`). Upošteva se tudi prepozna oddaja. Oddana vaja prinese +0,25 k končni oceni.
